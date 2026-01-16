@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "assets": {
+    "directory": "frontend/dist"
+  },
+  "functions": {
+    "directory": "functions"
+  },
+  "routes": [
+    {
+      "pattern": "/api/leaderboard",
+      "function": "api/leaderboard"
+    },
+    {
+      "pattern": "/api/test-ai",
+      "function": "api/test-ai"
+    },
+    {
+      "pattern": "/api/generate-level",
+      "function": "api/generate-level"
+    }
+  ]
+}
